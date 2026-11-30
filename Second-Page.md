@@ -1,0 +1,1 @@
+Another page for the wiki with **bold** text.
